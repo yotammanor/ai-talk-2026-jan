@@ -1,0 +1,3 @@
+npmRegistryServerConfig:
+  awsProfile: Eng-Dev
+  preferAwsEnvironmentCredentials: true

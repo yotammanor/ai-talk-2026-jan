@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+
+# macOS
+.DS_Store
+
+# Cursor
+.history
+.agents
+.cursor
+
+# Yarn
+.yarn
+
+# Build artifacts
+dist
+build
+
+# Local config
+*.local
+
+# Vite / Slidev
+.vite-inspect
+.remote-assets
+components.d.ts

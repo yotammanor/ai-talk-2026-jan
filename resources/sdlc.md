@@ -1,0 +1,7 @@
+Planning/Requirements Gathering
+Analysis
+Design
+Implementation/Development
+Testing
+Deployment
+Maintenance
