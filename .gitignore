@@ -6,8 +6,6 @@ node_modules
 
 # Cursor
 .history
-.agents
-.cursor
 
 # Yarn
 .yarn
